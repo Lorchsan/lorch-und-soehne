@@ -100,8 +100,8 @@ danziger:
           zutaten: Joghurt, frische Beeren, Nüsse
     bagels:
       titel: Bagels
-      einleitung: Handgemachte Bagels von Salomon Bagels aus Berlin, bei uns frisch
-        belegt und getoastet.
+      einleitung: Handgemachte Bagels von Salomon Bagels aus Berlin, getoastet und
+        dann frisch belegt
       eintraege:
         - name: Serrano
           preis: 6,80
@@ -125,7 +125,8 @@ danziger:
           preis: 4,00
     kuchen:
       titel: Selbstgebackener Kuchen
-      einleitung: Was es gibt, wechselt. Frag einfach nach dem heutigen Kuchen.
+      einleitung: Käsekuchen, Carrot Cake, kalter Hund, Crumble (je nach Saison mit
+        Apfel, Rhabarber oder Zwetschge), Banana Bread und vieles mehr
     suppen:
       titel: Hausgemachte Suppen
       eintraege:
