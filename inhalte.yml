@@ -128,7 +128,7 @@ danziger:
       einleitung: Käsekuchen, Carrot Cake, kalter Hund, Crumble (je nach Saison mit
         Apfel, Rhabarber oder Zwetschge), Banana Bread und vieles mehr
     suppen:
-      titel: Hausgemachte Suppen
+      titel: Hausgemachte Suppen (wechselndes Angebot)
       eintraege:
         - name: Daal
           preis: 8,80
@@ -138,12 +138,13 @@ danziger:
           preis: 9,50
         - name: Kleine Portion
           preis: 6,00
+          zutaten: Häufig auch Minestrone, Wirsing, Spitzkohl, Kürbis
         - name: + Wiener
           preis: 1,00
       hinweis: Allergene? Sprecht uns an!
 kommode:
   adresse:
-    gebaeude: Alte Bibliothek der Humboldt-Universität
+    gebaeude: Juristische Fakultät der Humboldt-Universität
     strasse: Bebelplatz 2
     plz_ort: 10117 Berlin
     stadtteil: Mitte
